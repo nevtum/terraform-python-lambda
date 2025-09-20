@@ -1,0 +1,8 @@
+.venv
+.zed
+.ropeproject
+.ruff_cache
+.vscode
+.terraform*
+.build
+__pycache__
